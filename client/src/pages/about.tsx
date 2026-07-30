@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import { SiFacebook, SiX, SiInstagram, SiLinkedin } from "react-icons/si";
 import aboutImage from "@assets/stock_images/modern_professional__e5adbaec.jpg";
-import abasImage from "@assets/abas_1768510277033.png";
+import fikirteImage from "@assets/Fikirte_1785450792740.png";
 import masreshaImage from "@assets/Masresha_1768490810808.jpeg";
 import teamMale1 from "@assets/stock_images/professional_busines_bff8e031.jpg";
 import teamMale2 from "@assets/stock_images/professional_busines_068300ed.jpg";
@@ -87,11 +87,11 @@ type TeamMember = {
 
 const team: TeamMember[] = [
   {
-    name: "Abas Usman",
+    name: "Fikirte Eshetu",
     role: "CEO & Founder",
-    initials: "AU",
-    image: abasImage,
-    imagePosition: "center 30%",
+    initials: "FE",
+    image: fikirteImage,
+    imagePosition: "center",
     linkedin: "https://www.linkedin.com/in/abasusman12/",
     twitter: "https://twitter.com/",
   },
