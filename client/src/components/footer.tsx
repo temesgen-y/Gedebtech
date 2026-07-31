@@ -3,6 +3,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { SiLinkedin, SiFacebook, SiTelegram, SiInstagram, SiYoutube, SiTiktok } from "react-icons/si";
 import { Logo } from "./logo";
 import gebetaTechLogo from "@assets/gebetatech_logo_1785451777956.png";
+import muleWaveLogo from "@assets/mulewave_logo_1785452940118.png";
 
 const footerLinks = {
   services: [
@@ -172,15 +173,6 @@ export function Footer() {
                   row never leaves a divider dangling at the end of a line. */}
               <div className="flex items-center gap-3">
                 <div className="h-6 w-px bg-border flex-shrink-0" />
-                <div
-                  className="bg-white rounded-md border border-black/10 px-3 py-1.5 flex items-center justify-center"
-                  data-testid="logo-partner-gedebtech"
-                >
-                  <Logo size="sm" linkToHome={false} />
-                </div>
-              </div>
-              <div className="flex items-center gap-3">
-                <div className="h-6 w-px bg-border flex-shrink-0" />
                 <a
                   href="https://www.gebetatech.com/"
                   target="_blank"
@@ -208,6 +200,30 @@ export function Footer() {
                     >
                       Tech
                     </span>
+                  </span>
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <div className="h-6 w-px bg-border flex-shrink-0" />
+                <a
+                  href="https://mulewave.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white rounded-md border border-black/10 px-3 py-1.5 flex items-center gap-2 hover:border-black/25 transition-colors"
+                  aria-label="Mule Wave Tech"
+                  data-testid="link-partner-mulewave"
+                >
+                  <img
+                    src={muleWaveLogo}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-6 w-6 object-contain flex-shrink-0"
+                  />
+                  <span
+                    className="text-sm font-extrabold tracking-tight whitespace-nowrap"
+                    style={{ color: "#1e3a6e" }}
+                  >
+                    Mule Wave Tech
                   </span>
                 </a>
               </div>
