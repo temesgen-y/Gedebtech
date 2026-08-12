@@ -1,13 +1,10 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { Layout } from "@/components/layout";
 import {
   ArrowRight,
-  MapPin,
   Briefcase,
-  Clock,
   Heart,
   Coffee,
   GraduationCap,
@@ -72,63 +69,6 @@ const benefits = [
     title: "Innovative Projects",
     description:
       "Be a part of groundbreaking projects that challenge the status quo and push the boundaries of technology. At Gedeb, your creativity and expertise will be at the forefront of every project.",
-  },
-];
-
-const jobListings = [
-  {
-    id: "1",
-    title: "Senior Full-Stack Developer",
-    department: "Engineering",
-    location: "Addis Ababa (Hybrid)",
-    type: "Full-time",
-    description:
-      "Join our engineering team to build scalable web applications using React, Node.js, and cloud technologies.",
-  },
-  {
-    id: "2",
-    title: "DevOps Engineer",
-    department: "Infrastructure",
-    location: "Addis Ababa (Hybrid)",
-    type: "Full-time",
-    description:
-      "Help us build and maintain our cloud infrastructure, CI/CD pipelines, and monitoring systems.",
-  },
-  {
-    id: "3",
-    title: "UI/UX Designer",
-    department: "Design",
-    location: "Remote",
-    type: "Full-time",
-    description:
-      "Create beautiful, intuitive user experiences for our enterprise software products.",
-  },
-  {
-    id: "4",
-    title: "Project Manager",
-    department: "Delivery",
-    location: "Addis Ababa",
-    type: "Full-time",
-    description:
-      "Lead cross-functional teams to deliver complex software projects on time and within budget.",
-  },
-  {
-    id: "5",
-    title: "Mobile Developer (React Native)",
-    department: "Engineering",
-    location: "Remote",
-    type: "Full-time",
-    description:
-      "Build cross-platform mobile applications for iOS and Android using React Native.",
-  },
-  {
-    id: "6",
-    title: "QA Engineer",
-    department: "Quality",
-    location: "Addis Ababa (Hybrid)",
-    type: "Full-time",
-    description:
-      "Ensure the quality of our software through manual and automated testing strategies.",
   },
 ];
 
@@ -300,54 +240,28 @@ export default function Careers() {
             <h2 className="font-serif text-3xl lg:text-4xl font-semibold mb-4">
               Open Positions
             </h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Find your next opportunity with Gedeb Technologies
-            </p>
           </div>
-          <div className="space-y-4">
-            {jobListings.map((job) => (
-              <Card
-                key={job.id}
-                className="hover-elevate transition-all duration-300"
-                data-testid={`card-job-${job.id}`}
-              >
-                <CardContent className="p-6">
-                  <div className="flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-6">
-                    <div className="flex-1">
-                      <div className="flex flex-wrap items-center gap-2 mb-2">
-                        <h3 className="font-semibold text-lg">{job.title}</h3>
-                        <Badge variant="secondary" className="text-xs">
-                          {job.type}
-                        </Badge>
-                      </div>
-                      <p className="text-muted-foreground text-sm mb-3">
-                        {job.description}
-                      </p>
-                      <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-                        <div className="flex items-center gap-1">
-                          <Briefcase className="h-4 w-4" />
-                          <span>{job.department}</span>
-                        </div>
-                        <div className="flex items-center gap-1">
-                          <MapPin className="h-4 w-4" />
-                          <span>{job.location}</span>
-                        </div>
-                      </div>
-                    </div>
-                    <Link href="/contact">
-                      <Button
-                        variant="outline"
-                        data-testid={`button-apply-${job.id}`}
-                      >
-                        Apply Now
-                        <ArrowRight className="ml-2 h-4 w-4" />
-                      </Button>
-                    </Link>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+          <Card className="max-w-2xl mx-auto" data-testid="card-no-openings">
+            <CardContent className="p-8 lg:p-10 text-center">
+              <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                <Briefcase className="h-6 w-6 text-primary" />
+              </div>
+              <h3 className="font-semibold text-lg mb-2">
+                No open positions at the moment
+              </h3>
+              <p className="text-muted-foreground text-sm mb-6">
+                We don't have any active openings right now, but we're always
+                glad to hear from talented people. Share your details and we'll
+                reach out when a role that matches your skills opens up.
+              </p>
+              <Link href="/contact">
+                <Button variant="outline" data-testid="button-openings-contact">
+                  Get in Touch
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </Link>
+            </CardContent>
+          </Card>
         </div>
       </section>
 
