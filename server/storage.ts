@@ -58,57 +58,6 @@ const blogPostsData: BlogPost[] = [
   },
 ];
 
-const jobListingsData: JobListing[] = [
-  {
-    id: "1",
-    title: "Senior Full-Stack Developer",
-    department: "Engineering",
-    location: "Addis Ababa (Hybrid)",
-    type: "Full-time",
-    description: "Join our engineering team to build scalable web applications using React, Node.js, and cloud technologies.",
-  },
-  {
-    id: "2",
-    title: "DevOps Engineer",
-    department: "Infrastructure",
-    location: "Addis Ababa (Hybrid)",
-    type: "Full-time",
-    description: "Help us build and maintain our cloud infrastructure, CI/CD pipelines, and monitoring systems.",
-  },
-  {
-    id: "3",
-    title: "UI/UX Designer",
-    department: "Design",
-    location: "Remote",
-    type: "Full-time",
-    description: "Create beautiful, intuitive user experiences for our enterprise software products.",
-  },
-  {
-    id: "4",
-    title: "Project Manager",
-    department: "Delivery",
-    location: "Addis Ababa",
-    type: "Full-time",
-    description: "Lead cross-functional teams to deliver complex software projects on time and within budget.",
-  },
-  {
-    id: "5",
-    title: "Mobile Developer (React Native)",
-    department: "Engineering",
-    location: "Remote",
-    type: "Full-time",
-    description: "Build cross-platform mobile applications for iOS and Android using React Native.",
-  },
-  {
-    id: "6",
-    title: "QA Engineer",
-    department: "Quality",
-    location: "Addis Ababa (Hybrid)",
-    type: "Full-time",
-    description: "Ensure the quality of our software through manual and automated testing strategies.",
-  },
-];
-
 const projectsData: Project[] = [
   {
     id: "1",
@@ -228,7 +177,7 @@ export class MemStorage implements IStorage {
   }
 
   async getJobListings(): Promise<JobListing[]> {
-    return jobListingsData;
+    return [];
   }
 
   async getProjects(): Promise<Project[]> {

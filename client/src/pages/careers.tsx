@@ -54,7 +54,7 @@ const benefits = [
     icon: TrendingUp,
     title: "Global Impact",
     description:
-      "Join a team that works on solutions with a global reach. Your work at Mereb will impact clients and communities around the world.",
+      "Join a team that works on solutions with a global reach. Your work at Gedeb will impact clients and communities around the world.",
   },
   {
     icon: Users,
