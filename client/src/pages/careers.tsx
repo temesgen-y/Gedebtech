@@ -4,7 +4,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout";
 import {
   ArrowRight,
-  Briefcase,
   Heart,
   Coffee,
   GraduationCap,
@@ -180,14 +179,6 @@ export default function Careers() {
               </Card>
             ))}
           </div>
-          <div className="text-center mt-10">
-            <Button size="lg" asChild>
-              <a href="#openings" data-testid="button-view-openings">
-                View Open Positions
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </a>
-            </Button>
-          </div>
         </div>
       </section>
 
@@ -231,37 +222,6 @@ export default function Careers() {
               </Card>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section id="openings" className="py-16 lg:py-24 bg-card scroll-mt-20">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="font-serif text-3xl lg:text-4xl font-semibold mb-4">
-              Open Positions
-            </h2>
-          </div>
-          <Card className="max-w-2xl mx-auto" data-testid="card-no-openings">
-            <CardContent className="p-8 lg:p-10 text-center">
-              <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                <Briefcase className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="font-semibold text-lg mb-2">
-                No open positions at the moment
-              </h3>
-              <p className="text-muted-foreground text-sm mb-6">
-                We don't have any active openings right now, but we're always
-                glad to hear from talented people. Share your details and we'll
-                reach out when a role that matches your skills opens up.
-              </p>
-              <Link href="/contact">
-                <Button variant="outline" data-testid="button-openings-contact">
-                  Get in Touch
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
-              </Link>
-            </CardContent>
-          </Card>
         </div>
       </section>
 
