@@ -228,7 +228,7 @@ export default function Careers() {
       <section className="py-16 lg:py-20 bg-primary">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="font-serif text-3xl lg:text-4xl font-semibold text-primary-foreground mb-4">
-            Don't See the Right Role?
+            Interested in Joining Us?
           </h2>
           <p className="text-primary-foreground/80 text-lg mb-8 max-w-2xl mx-auto">
             We're always looking for exceptional talent. Send us your resume and

@@ -824,7 +824,7 @@ export default function About() {
               variant="secondary"
               data-testid="button-about-careers"
             >
-              View Open Positions
+              Explore Careers
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
           </Link>
