@@ -52,8 +52,8 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    content: "+251 928 730 333",
-    href: "tel:+251928730333",
+    content: "+251 92 035 6063",
+    href: "tel:+251920356063",
   },
   {
     icon: Clock,
@@ -132,13 +132,13 @@ export default function Contact() {
             addressRegion: "Addis Ababa",
             addressCountry: "ET",
           },
-          telephone: "+251 928 730 333",
+          telephone: "+251 92 035 6063",
           openingHours: ["Mo-Fr 09:00-18:00"],
         }}
         faq={[
           {
             question: "How can I contact Gedeb Technologies?",
-            answer: "You can contact us via email at info@gedebtech.com, phone at +251 928 730 333, or fill out the contact form on this page. We're located in Addis Ababa, Ethiopia.",
+            answer: "You can contact us via email at info@gedebtech.com, phone at +251 92 035 6063, or fill out the contact form on this page. We're located in Addis Ababa, Ethiopia.",
           },
           {
             question: "What are your business hours?",

@@ -22,9 +22,9 @@ export const defaultChatbotConfig: ChatbotConfig = {
     secondary: "hsl(var(--secondary))",
   },
   contactLinks: {
-    whatsapp: "https://wa.me/251928730333",
+    whatsapp: "https://wa.me/251920356063",
     telegram: "https://t.me/masre24",
-    phone: "tel:+251928730333",
+    phone: "tel:+251920356063",
     contactForm: "/contact",
   },
   defaultTheme: "system",

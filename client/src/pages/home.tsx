@@ -215,7 +215,7 @@ export default function Home() {
             addressRegion: "Addis Ababa",
             addressCountry: "ET",
           },
-          telephone: "+251 928 730 333",
+          telephone: "+251 92 035 6063",
           openingHours: ["Mo-Fr 09:00-18:00"],
         }}
         review={{
@@ -689,7 +689,7 @@ export default function Home() {
             </p>
             <div className="space-y-1 mb-8">
               <p className="text-2xl lg:text-3xl font-bold text-foreground">
-                +251 928730333
+                +251 92 035 6063
               </p>
               <p className="text-xl font-semibold text-foreground"></p>
               <p className="text-primary font-medium">info@gedebtech.com</p>
