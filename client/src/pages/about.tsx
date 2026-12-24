@@ -17,8 +17,6 @@ import {
 } from "lucide-react";
 import { SiFacebook, SiX, SiInstagram, SiLinkedin } from "react-icons/si";
 import aboutImage from "@assets/stock_images/modern_professional__e5adbaec.jpg";
-import fikirteImage from "@assets/Fikirte_1785450792740.png";
-import masreshaImage from "@assets/Masresha_1768490810808.jpeg";
 import teamMale1 from "@assets/stock_images/professional_busines_bff8e031.jpg";
 import teamMale2 from "@assets/stock_images/professional_busines_068300ed.jpg";
 import teamMale3 from "@assets/stock_images/professional_busines_4b5e2a7c.jpg";
@@ -81,27 +79,24 @@ type TeamMember = {
   image: string | undefined;
   imagePosition?: string;
   imageSize?: number;
-  linkedin: string;
+  linkedin?: string;
   twitter: string;
 };
 
 const team: TeamMember[] = [
   {
-    name: "Fikirte Eshetu",
+    name: "Abas",
     role: "CEO & Founder",
-    initials: "FE",
-    image: fikirteImage,
-    imagePosition: "center",
+    initials: "AB",
+    image: undefined,
     linkedin: "https://www.linkedin.com/in/abasusman12/",
     twitter: "https://twitter.com/",
   },
   {
-    name: "Masresha Yayeh",
+    name: "Usman",
     role: "CTO",
-    initials: "MY",
-    image: masreshaImage,
-    imagePosition: "center 35%",
-    linkedin: "https://www.linkedin.com/in/masreshay/",
+    initials: "US",
+    image: undefined,
     twitter: "https://twitter.com/",
   },
   {
@@ -748,16 +743,18 @@ export default function About() {
                     >
                       <SiInstagram className="h-4 w-4" />
                     </a>
-                    <a
-                      href={member.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-muted-foreground hover:text-primary transition-colors"
-                      aria-label={`${member.name} LinkedIn`}
-                      data-testid={`link-linkedin-${member.name.toLowerCase().replace(/\s/g, "-")}`}
-                    >
-                      <SiLinkedin className="h-4 w-4" />
-                    </a>
+                    {member.linkedin && (
+                      <a
+                        href={member.linkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-muted-foreground hover:text-primary transition-colors"
+                        aria-label={`${member.name} LinkedIn`}
+                        data-testid={`link-linkedin-${member.name.toLowerCase().replace(/\s/g, "-")}`}
+                      >
+                        <SiLinkedin className="h-4 w-4" />
+                      </a>
+                    )}
                   </div>
                 </CardContent>
               </Card>
